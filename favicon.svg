@@ -1,0 +1,25 @@
+<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sp-bg" x1="2" y1="2" x2="38" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0073EA"/>
+      <stop offset="55%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+    <linearGradient id="sp-emerald" x1="23" y1="22" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22C55E"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="38" height="38" rx="10.5" fill="url(#sp-bg)"/>
+  <rect x="7.5" y="11" width="17" height="19" rx="3.2" transform="rotate(-7 7.5 11)" fill="#FFFFFF" fill-opacity="0.24"/>
+  <rect x="15.5" y="6.5" width="9" height="3.8" rx="1.9" fill="#E0E7FF"/>
+  <rect x="10.5" y="9" width="19" height="22" rx="3.5" fill="#FFFFFF"/>
+  <path d="M10.5 12.5C10.5 10.567 12.067 9 14 9H26C27.933 9 29.5 10.567 29.5 12.5V14.5H10.5V12.5Z" fill="#ECFDF3"/>
+  <rect x="13" y="11.2" width="6.5" height="1.8" rx="0.9" fill="#17B26A"/>
+  <rect x="21.5" y="11.2" width="5.5" height="1.8" rx="0.9" fill="#6CE9A6"/>
+  <rect x="12.5" y="17" width="5" height="2.4" rx="1.2" fill="#0073EA"/>
+  <rect x="12.5" y="21.5" width="5" height="2.4" rx="1.2" fill="#F79009"/>
+  <rect x="12.5" y="26" width="5" height="2.4" rx="1.2" fill="#7F56D9"/>
+  <circle cx="29.5" cy="29.5" r="6.5" fill="url(#sp-emerald)" stroke="#FFFFFF" stroke-width="1.8"/>
+  <path d="M29.5 26.3V32.1M29.5 32.1L27.1 29.8M29.5 32.1L31.9 29.8" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

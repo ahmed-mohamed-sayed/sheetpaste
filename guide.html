@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>User Guide &amp; Documentation — SheetPaste for monday.com</title>
+  <meta name="description"
+    content="Step-by-step documentation for pasting Excel and Google Sheets data, running Pre-Flight Visual Diffs, using 1-Click Undo, and exporting clean subitems in SheetPaste." />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="./index.html">
+        <img src="./favicon.svg" alt="SheetPaste logo" width="34" height="34" />
+        <span>Sheet<span class="brand-accent">Paste</span></span>
+      </a>
+      <nav class="nav-links">
+        <a href="./index.html">Overview</a>
+        <a class="active" href="./guide.html">User Guide</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms of Service</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="prose-header">
+    <div class="container-narrow">
+      <span class="badge badge-blue">Documentation</span>
+      <h1>SheetPaste User Guide</h1>
+      <div class="prose-meta">Everything you need to paste, update, undo, and export spreadsheets inside monday.com.
+      </div>
+    </div>
+  </section>
+
+  <main class="prose">
+    <div class="container-narrow">
+      <div class="callout">
+        <strong>100% Zero-Server Privacy:</strong> SheetPaste runs entirely inside your local browser session using the
+        official monday.com SDK. Your spreadsheets and board items are never uploaded to any external server.
+      </div>
+
+      <h2>1. Adding SheetPaste to a Board</h2>
+      <ol>
+        <li>Open any monday.com board where you want to paste updates or export clean data.</li>
+        <li>Click the <strong>+</strong> button next to your board views (top bar, beside <em>Main table</em>) and
+          choose <strong>Apps → SheetPaste</strong>.</li>
+        <li>SheetPaste automatically loads your board's live groups, columns, items, subitems, and formula/mirror
+          metadata.</li>
+      </ol>
+
+      <h2>2. Importing &amp; Updating from Excel or Google Sheets</h2>
+      <h3>Step 1: Paste or Upload Data</h3>
+      <ul>
+        <li><strong>Direct Clipboard Paste (<kbd>Ctrl</kbd>+<kbd>V</kbd> / <kbd>⌘</kbd>+<kbd>V</kbd>):</strong>
+          Highlight cells (including your header row) in Microsoft Excel or Google Sheets, copy them, click inside the
+          <em>Direct Excel &amp; Sheets Paste</em> box, and paste. Click <strong>Analyze Pasted Data</strong>.
+        </li>
+        <li><strong>Spreadsheet File Upload:</strong> Drag and drop or browse for any <code>.xlsx</code>,
+          <code>.xls</code>, <code>.csv</code>, or <code>.tsv</code> file.
+        </li>
+      </ul>
+
+      <h3>Step 2: Map Columns &amp; Choose Your Update Strategy</h3>
+      <p>SheetPaste auto-matches your spreadsheet headers to monday.com board columns by name. Review or adjust two key
+        settings:</p>
+      <ul>
+        <li><strong>Match Key Column:</strong> Choose how rows in your sheet match existing board items — by <em>monday
+            Item ID</em>, <em>Item Name</em>, or any unique identifier column on your board (such as <em>SKU Code</em>,
+          <em>Order ID</em>, or <em>Client Email</em>).
+        </li>
+        <li><strong>Update Strategy:</strong>
+          <ul>
+            <li><strong>Upsert (Create + Update):</strong> Updates existing matched items and creates new items in your
+              chosen target group when no match exists.</li>
+            <li><strong>Update Existing Only:</strong> Modifies matched items only and safely ignores unmatched rows.
+            </li>
+            <li><strong>Fill Blanks Only:</strong> Populates empty cells on matched board items without ever overwriting
+              existing values.</li>
+          </ul>
+        </li>
+      </ul>
+
+      <h3>Step 3: Pre-Flight Visual Diff &amp; Smart Auto-Fix</h3>
+      <p>Click <strong>Run Visual Diff</strong> to inspect every change before touching your live board:</p>
+      <ul>
+        <li><strong>Summary Counters:</strong> View exact counts of <em>New Items</em>, <em>Modified Rows</em>,
+          <em>Unchanged Rows</em>, and <em>Smart Auto-Fixed Cells</em>.
+        </li>
+        <li><strong>Smart Auto-Fix:</strong> Automatically trims stray whitespace, corrects minor Status label typos
+          (for example, <code>"Actve" → "Active"</code>), standardizes mixed date formats (such as
+          <code>DD/MM/YYYY</code> or <code>MM/DD/YYYY</code>) into ISO <code>YYYY-MM-DD</code>, and strips currency
+          symbols/thousand separators from Number columns.
+        </li>
+        <li><strong>Near-Duplicate Warnings:</strong> Alerts you when a newly created row looks suspiciously close to an
+          existing board item name so you avoid accidental duplicates.</li>
+      </ul>
+
+      <h3>Step 4: Sync &amp; 1-Click Instant Undo</h3>
+      <ol>
+        <li>Click <strong>Sync Changes to monday.com</strong>. SheetPaste automatically adjusts parallel sync speed to
+          respect monday.com API complexity budgets. You can click <strong>Stop</strong> at any moment to pause cleanly.
+        </li>
+        <li>Before writing any changes, SheetPaste records a local rollback snapshot in your browser storage on your
+          device.</li>
+        <li>Need to revert? Click <strong>Undo Last Run</strong> to restore every modified column back to its previous
+          value and archive/delete newly created items — or click <strong>Download Backup</strong> to save an offline
+          JSON record of the pre-sync state.</li>
+      </ol>
+
+      <h2>3. Clean Subitem, Formula &amp; Mirror Export</h2>
+      <p>Switch to the <strong>Clean Export</strong> tab at the top right of SheetPaste whenever you need BI-, Pivot-,
+        or finance-ready files without broken summary header rows:</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Export Mode</th>
+            <th>Formats</th>
+            <th>Best For</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>1. Flat Analytics Table</strong></td>
+            <td><code>.xlsx</code>, <code>.csv</code></td>
+            <td>Excel Pivot Tables, Power BI, Looker Studio — repeats parent item columns cleanly on every subitem row.
+            </td>
+          </tr>
+          <tr>
+            <td><strong>2. Normalized Multi-Tab Workbook</strong></td>
+            <td><code>.xlsx</code></td>
+            <td>SQL imports &amp; relational models — creates <strong>Tab 1 (Items)</strong> and <strong>Tab 2
+                (Subitems)</strong> linked via <code>Parent Item ID</code>.</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>Both modes resolve live <strong>Formula</strong> values and linked <strong>Mirror</strong> display values
+        directly into clean spreadsheet cells.</p>
+
+      <h2>4. Supported Column Types</h2>
+      <ul>
+        <li><strong>Read &amp; Write (Paste / Import):</strong> Item Name, Text, Long Text, Numbers, Status
+          (auto-matches valid labels), Date (<code>YYYY-MM-DD</code> + Smart Auto-Fix), Email, Phone, Dropdown, and
+          Link.</li>
+        <li><strong>Read &amp; Clean Export:</strong> All standard columns plus Subitems, Formula columns (live
+          calculated output), and Mirror columns (resolved display text).</li>
+      </ul>
+
+      <h2>5. Plans &amp; Row Limits (Free vs. Pro)</h2>
+      <ul>
+        <li><strong>Free Plan:</strong> Includes 100% of SheetPaste features (Direct Paste, File Upload, Visual Diff,
+          Smart Auto-Fix, 1-Click Undo, and Clean Export) for up to <strong>50 rows per run</strong>.</li>
+        <li><strong>Pro Plan:</strong> Removes the 50-row cap for <strong>unlimited rows</strong> across your entire
+          monday.com account. Upgrade anytime inside the app via monday.com's built-in plan selector.</li>
+      </ul>
+
+      <h2>6. Need Help?</h2>
+      <p>Have a question, feature request, or enterprise security inquiry? Contact our support team anytime at <a
+          href="mailto:ahmed.sayed.ams@gmail.com">ahmed.sayed.ams@gmail.com</a>.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2026 SheetPaste. Built for the monday.com Marketplace.</div>
+      <div class="footer-links">
+        <a href="./index.html">Overview</a>
+        <a href="./guide.html">User Guide</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms of Service</a>
+        <a href="mailto:ahmed.sayed.ams@gmail.com">Support</a>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — SheetPaste for monday.com</title>
+  <meta name="description"
+    content="SheetPaste Privacy Policy. 100% client-side, zero-server architecture: your monday.com board data and spreadsheets never leave your browser." />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="./index.html">
+        <img src="./favicon.svg" alt="SheetPaste logo" width="34" height="34" />
+        <span>Sheet<span class="brand-accent">Paste</span></span>
+      </a>
+      <nav class="nav-links">
+        <a href="./index.html">Overview</a>
+        <a href="./guide.html">User Guide</a>
+        <a class="active" href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms of Service</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="prose-header">
+    <div class="container-narrow">
+      <span class="badge">Zero-Server Privacy</span>
+      <h1>Privacy Policy</h1>
+      <div class="prose-meta">Effective Date: December 4, 2026 • Last Updated: December 4, 2026</div>
+    </div>
+  </section>
+
+  <main class="prose">
+    <div class="container-narrow">
+      <div class="callout">
+        <strong>Privacy Summary in Plain English:</strong> SheetPaste operates as a 100% client-side application hosted
+        on monday.com's infrastructure. We operate <strong>zero external backend servers or databases</strong>. We never
+        collect, transmit, store, view, or sell your monday.com board items, spreadsheets, or Personally Identifiable
+        Information (PII).
+      </div>
+
+      <h2>1. Scope of This Policy</h2>
+      <p>This Privacy Policy explains how <strong>SheetPaste</strong> ("we", "us", or "our") handles information when
+        you install or use the SheetPaste application within the <a href="https://monday.com" target="_blank"
+          rel="noopener">monday.com</a> platform, or when you visit our documentation pages.</p>
+
+      <h2>2. Zero-Server Architecture &amp; Data Processing</h2>
+      <p>SheetPaste is built specifically so that customer data remains strictly between your web browser and your
+        monday.com account:</p>
+      <ul>
+        <li><strong>In-Browser Processing Only:</strong> When you paste clipboard cells, upload <code>.xlsx</code> or
+          <code>.csv</code> files, preview Visual Diffs, apply Smart Auto-Fix, or generate Clean Exports, every
+          calculation executes locally inside your browser session on your own device.
+        </li>
+        <li><strong>Direct monday.com API Communication:</strong> Board reads and item updates travel directly between
+          your authenticated browser session and monday.com's official GraphQL API using the official
+          <code>monday-sdk-js</code> client. No proxy or external server sits in the middle.
+        </li>
+        <li><strong>Hosted on monday.com Infrastructure:</strong> SheetPaste's static application assets are hosted
+          directly on monday.com's official app CDN (<code>*.cdn2.monday.app</code>).</li>
+      </ul>
+
+      <h2>3. Permissions &amp; monday.com Scopes Used</h2>
+      <p>SheetPaste requests the minimum OAuth permissions necessary to function:</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Scope</th>
+            <th>Purpose</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>boards:read</code></td>
+            <td>Reads the active board's columns, groups, items, subitems, and formula/mirror values in your browser to
+              build Visual Diffs and Clean Exports, and checks your active monday.com app subscription plan.</td>
+          </tr>
+          <tr>
+            <td><code>boards:write</code></td>
+            <td>Creates or updates board items when you explicitly click <strong>Sync Changes</strong>, or restores
+              prior values when you explicitly click <strong>Undo Last Run</strong>.</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>SheetPaste does not request access to user profiles, private messages, account billing details, or workspaces
+        outside the board you open.</p>
+
+      <h2>4. Local Browser Undo Snapshots &amp; Retention</h2>
+      <p>To power the <strong>1-Click Instant Undo</strong> feature without using external servers:</p>
+      <ul>
+        <li>Before applying a bulk sync, SheetPaste saves a temporary rollback snapshot locally inside your own web
+          browser's on-device storage.</li>
+        <li>Snapshots never leave your computer and are accessible only to the SheetPaste origin inside your browser.
+        </li>
+        <li>SheetPaste automatically retains at most the <strong>5 most recent snapshots per board</strong> on your
+          device and prunes older snapshots automatically.</li>
+        <li>You can permanently delete all local snapshots at any time by clearing site data in your browser settings or
+          uninstalling the app.</li>
+      </ul>
+
+      <h2>5. Personal Data (PII), Analytics &amp; Third-Party Sharing</h2>
+      <ul>
+        <li><strong>No Collection of Board PII:</strong> Even if your boards or spreadsheets contain names, email
+          addresses, phone numbers, or financial records, SheetPaste never transmits or logs that data outside your
+          browser and monday.com.</li>
+        <li><strong>No Third-Party Trackers or Ad Networks:</strong> SheetPaste embeds zero third-party advertising
+          trackers, session recorders, or external analytics scripts inside the monday.com app view.</li>
+        <li><strong>No Subprocessors for Customer Board Data:</strong> Because we operate no external backend database
+          for app operations, no third-party subprocessors receive your spreadsheet or board content.</li>
+        <li><strong>Support Correspondence:</strong> If you email us voluntarily for support, we use your email address
+          and message solely to respond to and resolve your inquiry.</li>
+      </ul>
+
+      <h2>6. Billing &amp; Subscription Data</h2>
+      <p>Paid subscriptions for SheetPaste Pro are processed exclusively through <strong>monday.com Built-in
+          Monetization</strong>. Payment methods, invoices, and billing details are managed directly by monday.com under
+        <a href="https://monday.com/l/privacy/privacy-policy/" target="_blank" rel="noopener">monday.com's Privacy
+          Policy</a>. SheetPaste only reads a non-personal plan identifier (<code>plan_id</code> and trial status) via
+        the monday.com API to unlock unlimited rows.
+      </p>
+
+      <h2>7. Security Measures</h2>
+      <ul>
+        <li>All communication between your browser and monday.com occurs over encrypted HTTPS/TLS connections enforced
+          by monday.com.</li>
+        <li>SheetPaste enforces strict Content Security Policy (CSP) compatibility with zero dynamic script evaluation
+          and zero external network calls.</li>
+      </ul>
+
+      <h2>8. Your Privacy Rights (GDPR / CCPA)</h2>
+      <p>Because SheetPaste does not store personal data on developer-controlled servers, your monday.com workspace
+        administrator retains full control over all board records directly inside monday.com. If you have contacted our
+        support email and wish to access, correct, or delete your support correspondence under GDPR, UK GDPR, CCPA, or
+        other privacy laws, contact us below and we will fulfill your request promptly.</p>
+
+      <h2>9. Changes to This Privacy Policy</h2>
+      <p>We may update this Privacy Policy periodically to reflect product improvements or regulatory requirements. Any
+        changes will be posted on this page with an updated "Last Updated" date.</p>
+
+      <h2>10. Contact Us</h2>
+      <p>If you have any questions about this Privacy Policy or SheetPaste's security architecture, please contact us
+        at: <a href="mailto:ahmed.sayed.ams@gmail.com">ahmed.sayed.ams@gmail.com</a>.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2026 SheetPaste. Built for the monday.com Marketplace.</div>
+      <div class="footer-links">
+        <a href="./index.html">Overview</a>
+        <a href="./guide.html">User Guide</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms of Service</a>
+        <a href="mailto:ahmed.sayed.ams@gmail.com">Support</a>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>
